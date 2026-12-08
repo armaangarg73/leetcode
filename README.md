@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/armaangarg73/leetcode/tree/master/0078-subsets) |
 | [0190-reverse-bits](https://github.com/armaangarg73/leetcode/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/armaangarg73/leetcode/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/armaangarg73/leetcode/tree/master/0231-power-of-two) |
 | [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/armaangarg73/leetcode/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
 ## Linked List
 |  |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/armaangarg73/leetcode/tree/master/0143-reorder-list) |
 | [0203-remove-linked-list-elements](https://github.com/armaangarg73/leetcode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/armaangarg73/leetcode/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/armaangarg73/leetcode/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/armaangarg73/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/armaangarg73/leetcode/tree/master/0509-fibonacci-number) |
 | [2487-remove-nodes-from-linked-list](https://github.com/armaangarg73/leetcode/tree/master/2487-remove-nodes-from-linked-list) |
@@ -332,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/armaangarg73/leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/armaangarg73/leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/armaangarg73/leetcode/tree/master/0066-plus-one) |
+| [0231-power-of-two](https://github.com/armaangarg73/leetcode/tree/master/0231-power-of-two) |
 | [0380-insert-delete-getrandom-o1](https://github.com/armaangarg73/leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0509-fibonacci-number](https://github.com/armaangarg73/leetcode/tree/master/0509-fibonacci-number) |
 | [0539-minimum-time-difference](https://github.com/armaangarg73/leetcode/tree/master/0539-minimum-time-difference) |
