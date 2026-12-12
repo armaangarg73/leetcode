@@ -12,29 +12,25 @@
 class Solution {
 public:
 
+    bool ans = true ;
+
     int height(TreeNode* root) {
         if(root==NULL) {
             return 0 ;
         }
         int leftHeight = height(root->left);
         int rightHeight = height(root->right);
+
+        if(abs(leftHeight-rightHeight)>1){
+            ans = false ;
+        }
         int height = max(leftHeight , rightHeight) + 1 ;
 
         return height ;
     }
 
     bool isBalanced(TreeNode* root) {
-        if(root == NULL) return true ;
-        int leftHeight = height(root->left);
-        int rightHeight = height(root->right);
-        int diff = abs(leftHeight - rightHeight);
-
-        int leftAns = isBalanced(root->left);
-        int rightAns = isBalanced(root->right);
-
-        if(diff<=1 && leftAns && rightAns){
-            return true ;
-        }
-        return false ;
+        height(root);
+        return ans ;
     }
 };
