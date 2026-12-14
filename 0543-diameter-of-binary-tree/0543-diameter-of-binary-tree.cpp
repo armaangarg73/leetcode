@@ -12,27 +12,19 @@
 class Solution {
 public:
 
-   int best = 0;
+    int res = 0 ;
+    int fun(TreeNode* root) {
+        if(root == NULL) return 0 ;
 
-    int height(TreeNode* node) {
-
-        if(node == NULL) {
-            return -1;
-        }
-
-        int L = height(node->left);
-        int R = height(node->right);
-
-        best = max(best, (L + 1) + (R + 1));
-
-        return 1 + max(L, R);
+        int left = fun(root->left);
+        int right = fun(root->right);
+        int sum = left+right ;
+        res = max(res , sum) ;
+        return 1 + max(left , right);
     }
 
     int diameterOfBinaryTree(TreeNode* root) {
-
-        height(root);
-
-        return best;
+        fun(root);
+        return res ;
     }
-    
 };
