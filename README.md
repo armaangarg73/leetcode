@@ -283,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/armaangarg73/leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/armaangarg73/leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/armaangarg73/leetcode/tree/master/0042-trapping-rain-water) |
+| [0070-climbing-stairs](https://github.com/armaangarg73/leetcode/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/armaangarg73/leetcode/tree/master/0085-maximal-rectangle) |
 | [0118-pascals-triangle](https://github.com/armaangarg73/leetcode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/armaangarg73/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -344,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/armaangarg73/leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/armaangarg73/leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/armaangarg73/leetcode/tree/master/0066-plus-one) |
+| [0070-climbing-stairs](https://github.com/armaangarg73/leetcode/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/armaangarg73/leetcode/tree/master/0231-power-of-two) |
 | [0380-insert-delete-getrandom-o1](https://github.com/armaangarg73/leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0509-fibonacci-number](https://github.com/armaangarg73/leetcode/tree/master/0509-fibonacci-number) |
@@ -776,6 +778,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/armaangarg73/leetcode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/armaangarg73/leetcode/tree/master/0509-fibonacci-number) |
 ## Range Minimum/Maximum Query
 |  |
