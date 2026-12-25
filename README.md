@@ -271,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/armaangarg73/leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2596-check-knight-tour-configuration](https://github.com/armaangarg73/leetcode/tree/master/2596-check-knight-tour-configuration) |
 | [2616-minimize-the-maximum-difference-of-pairs](https://github.com/armaangarg73/leetcode/tree/master/2616-minimize-the-maximum-difference-of-pairs) |
+| [2742-painting-the-walls](https://github.com/armaangarg73/leetcode/tree/master/2742-painting-the-walls) |
 | [2965-find-missing-and-repeated-values](https://github.com/armaangarg73/leetcode/tree/master/2965-find-missing-and-repeated-values) |
 | [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/armaangarg73/leetcode/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
 ## Prefix Sum
@@ -300,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0871-minimum-number-of-refueling-stops](https://github.com/armaangarg73/leetcode/tree/master/0871-minimum-number-of-refueling-stops) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/armaangarg73/leetcode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [2616-minimize-the-maximum-difference-of-pairs](https://github.com/armaangarg73/leetcode/tree/master/2616-minimize-the-maximum-difference-of-pairs) |
+| [2742-painting-the-walls](https://github.com/armaangarg73/leetcode/tree/master/2742-painting-the-walls) |
 ## Greedy
 |  |
 | ------- |
